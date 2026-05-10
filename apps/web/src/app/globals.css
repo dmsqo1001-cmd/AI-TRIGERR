@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-root: #1e1f22;
+  --bg-panel: #2b2d31;
+  --bg-feed: #313338;
+  --bg-message: #2b2d31;
+  --border-strong: #3f4147;
+  --text: #dbdee1;
+  --text-strong: #f2f3f5;
+  --text-muted: #b5bac1;
+  --text-faint: #949ba4;
+  --accent: #5865f2;
+  --accent-soft: #949cf7;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg-root);
+  color: var(--text);
+}

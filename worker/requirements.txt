@@ -1,0 +1,2 @@
+# No third-party deps for MVP 1 placeholder.
+# MVP 2: supabase-py, httpx, etc.
